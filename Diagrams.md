@@ -1,0 +1,1 @@
+TODO: sequence diagram (partial escrow and full escrow cases) + class diagram
