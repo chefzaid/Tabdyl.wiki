@@ -1,7 +1,7 @@
 
 # Sequence diagram
 ## Partial escrow
-![View](https://drive.google.com/file/d/1p6qs65asrLLjCzuKCQXpQ9uLvls3RzMI/view)
+![View](https://drive.google.com/file/d/1p6qs65asrLLjCzuKCQXpQ9uLvls3RzMI/view?usp=sharing)
 
 Loop over offers until the Requester accepts one
 
