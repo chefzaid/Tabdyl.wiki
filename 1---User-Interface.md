@@ -9,4 +9,7 @@ The ads section will provide a way to post ads whether for selling or buying cur
 
 The account section will be for managing your account, providing your bank details and proving your identity as a KYC process
 
+There will also be a notation system to give rate and give feedback about users and build trust
+There will also be the possibility to massage the user once they are matched
+
 TODO: add a mock presenting the user interface
