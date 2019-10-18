@@ -11,9 +11,13 @@ The same as the partial escrow except that is is the platform that the sender se
 # Class diagram
 ## Physical description
 **User** (firstname, lastname, birthdate, address, email, phonenumber, bankaccount, idcard/passport, picture, username, password, datetime)
+
 **BankAccount** (user, label, country, currency, bankName, iban/rib, swift, datetime)
+
 **Ad** (title, description, amount, acceptedPaymentMethods, datetime)
+
 **Offer** (description, exchangerate, equivalentAmount, paymentMethod, datetime)
+
 **Message** (text, from, to, datetime)
 
 ## Diagram
